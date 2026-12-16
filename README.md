@@ -10,13 +10,14 @@ HereSphere 非官方简体中文本地化补丁，采用 Unreal Engine 外挂 `_
 - 游戏补丁格式：Unreal Engine `.pak`
 
 GitHub 的 Languages 面板会根据仓库中的 `.ps1` 和 `.bat` 文件自动识别 PowerShell 与 Batchfile。
+
 ## 安装
 
-1. 下载本仓库中的文件，确保安装脚本、`find_heresphere_paks.ps1` 与汉化 PAK 放在同一文件夹。
+1. 从 [Releases 页面](https://github.com/ZaieWorld/HereSphere_CHS/releases/latest) 下载 `HereSphere_CHS_GitHub.zip` 并解压，确保安装脚本、`find_heresphere_paks.ps1` 与汉化 PAK 放在同一文件夹。
 2. 运行 `安装汉化补丁.bat`。
 3. 完全退出并重新启动 HereSphere。
 
-脚本会检查 Steam 注册表和 `libraryfolders.vdf` 中的 Steam 库，支持常见正式版和 Demo 版目录。若自动定位失败，可把脚本与 PAK 放入游戏的 `HereSphere\Content\Paks` 目录后运行。
+脚本会检查 Steam 注册表和 `libraryfolders.vdf` 中的 Steam 库，支持常见正式版和 Demo 版目录。若自动定位失败，可把脚本与 PAK 放入游戏的 `HereSphere\\Content\\Paks` 目录后运行。
 
 ## 还原英文
 
@@ -29,4 +30,3 @@ GitHub 的 Languages 面板会根据仓库中的 `.ps1` 和 `.bat` 文件自动�
 ## 免责声明
 
 这是社区制作的非官方本地化补丁，与 HereSphere 开发者无关。请先退出游戏再安装或还原。使用前建议备份个人设置。
-
