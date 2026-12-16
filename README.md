@@ -2,6 +2,14 @@
 
 HereSphere 非官方简体中文本地化补丁，采用 Unreal Engine 外挂 `_P.pak` 方式安装，不包含游戏本体文件。
 
+## 使用技术与语言
+
+- 汉化文本：简体中文（zh-CN）
+- Steam 安装路径检测：PowerShell
+- Windows 安装与还原入口：批处理（Batch）
+- 游戏补丁格式：Unreal Engine `.pak`
+
+GitHub 的 Languages 面板会根据仓库中的 `.ps1` 和 `.bat` 文件自动识别 PowerShell 与 Batchfile。
 ## 安装
 
 1. 下载本仓库中的文件，确保安装脚本、`find_heresphere_paks.ps1` 与汉化 PAK 放在同一文件夹。
