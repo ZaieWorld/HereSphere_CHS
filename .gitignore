@@ -1,0 +1,8 @@
+# Windows/game files and local extraction artifacts
+HereSphere-WindowsNoEditor.pak
+HereSphere-WindowsNoEditor\
+work_unpacked\
+work_patch\
+asset_import_test\
+img_*.png
+*.log
